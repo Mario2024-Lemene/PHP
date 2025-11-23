@@ -1,0 +1,8 @@
+<?php 
+/**
+ * dol
+ */
+class Mensagem{
+
+}
+?>

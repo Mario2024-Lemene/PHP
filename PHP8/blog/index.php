@@ -2,7 +2,10 @@
 #declare(strict_types = 1);
 # requisitando o arquivo helpers
 require_once "helpers.php";
+#requisistando o arquivo que esta dentro da pasta sistema chamado configuracao.php
 require_once 'sistema/configuracao.php';
+#requisitando o arquivo que esta dentro da pasta sistema/Nucle denominada Mensagem.php
+include_once 'sistema/Nucleo/Mensagem.php';
 
 # dando echo de funções no arquivo helper
 $texto = "<h1>Ola</h1> <strong>Mundo</strong>"; // possui 49 caracteres
@@ -146,3 +149,6 @@ $limparNumero = preg_replace('/[^0-9]/', '♪', $cpf);
 // ira substituir tudo diferente da expressão [0-9] e colocar o valor ♪ no lugar
 echo $limparNumero."<br>";
 var_dump(validarCPF($cpf));
+echo "<h3>Introdução de Classes</h3>";
+$msg = new Mensagem();//criando um objecto
+var_dump($msg);
