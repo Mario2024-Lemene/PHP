@@ -302,3 +302,21 @@ function tabuada(int $valor, int $limite = 10)
         echo "$i x $valor = <strong>$mul</strong> <br>";
     }
 }
+
+/**
+ * Ira validar o CPF de uma pessoa
+ * @param string $cpf o cpf do individuo
+ * @return bool
+ * @author Dolvino Mario Lemene
+ */
+function validarCPF(string $cpf): bool
+{ 
+    $cpf = preg_replace('[^0-9]', '', $cpf);//ira limpar todo que for diferente de [0-9]
+    // ira ver se o cpf tem 11 caracteres ou se possui digitos repetidos(essa expresso foi retirada do site Live Regex)
+    if (mb_strlen($cpf) != 11) {
+        return false;
+    }
+    //  or preg_match('/{\d}\1{10}/', $cpf)
+
+    return true;
+}

@@ -136,6 +136,13 @@ echo hubParImpar(-7);
 
 echo "<h3>Estrutura de Repetição</h3>";
 for ($i = 0; $i < 10; $i++) {
-    echo ($i % 2==0 ? "$i par": " $i impar<br>");
+    echo ($i % 2 == 0 ? "$i par" : " $i impar<br>");
 }
-tabuada(12,2);
+tabuada(12, 12);
+
+echo "<h3>Expressões regulares no PHP</h3>";
+$cpf = '22222222222';
+$limparNumero = preg_replace('/[^0-9]/', '♪', $cpf);
+// ira substituir tudo diferente da expressão [0-9] e colocar o valor ♪ no lugar
+echo $limparNumero."<br>";
+var_dump(validarCPF($cpf));
