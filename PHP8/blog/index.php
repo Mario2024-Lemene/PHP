@@ -151,4 +151,8 @@ echo $limparNumero."<br>";
 var_dump(validarCPF($cpf));
 echo "<h3>Introdução de Classes</h3>";
 $msg = new Mensagem();//criando um objecto
-var_dump($msg);
+// $msg->css = "Essa vai ser a mensagem";
+$msg->rederizar();
+echo "<pre>";
+print_r($msg);
+echo "</pre>";
